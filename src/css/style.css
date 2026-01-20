@@ -193,7 +193,7 @@ section button:hover {
   display: flex;
   gap: 142px;
   flex-wrap: wrap;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
   height: 128px;
   width: 100%;
